@@ -1641,6 +1641,79 @@ header .logo a {
 #resume .resume-timeline {
 	max-width: 980px;
 }
+/* Work experience */
+.work-history {
+	display: grid;
+	gap: 2rem;
+	margin: 1.5rem 0 6rem;
+}
+.work-entry {
+	display: grid;
+	grid-template-columns: 7rem minmax(0, 1fr);
+	gap: 2.5rem;
+	padding: 3rem;
+	background: #fff;
+	border-left: 4px solid #24c9ad;
+	border-radius: 1rem;
+	box-shadow: 0 4px 16px rgba(20, 53, 49, .07);
+	overflow-wrap: anywhere;
+}
+.work-entry img {
+	width: 7rem;
+	height: 7rem;
+	object-fit: contain;
+}
+.work-entry h3, .work-entry p {
+	margin: 0;
+}
+.work-entry p {
+	color: #505959;
+	line-height: 1.65;
+}
+.work-entry .work-dates {
+	float: right;
+	margin: 0 0 1rem 1rem;
+	padding: .4rem 1.2rem;
+	border-radius: 2rem;
+	background: #e4f8f4;
+	color: #116456;
+	font: 1.3rem/1.6 "poppins-medium", sans-serif;
+}
+.work-entry .work-company {
+	margin: .3rem 0 1rem;
+	color: #107565;
+	font: 1.6rem/1.5 "poppins-medium", sans-serif;
+}
+@media screen and (max-width: 850px) {
+	.work-entry {
+		padding: 2rem;
+		grid-template-columns: 5rem minmax(0, 1fr);
+		gap: 1.5rem;
+	}
+	.work-entry img {
+		height: 5rem;
+	}
+	.work-entry .work-dates {
+		float: none;
+		width: fit-content;
+		margin-left: 0;
+	}
+}
+@media screen and (max-width: 520px) {
+	.work-entry {
+		display: block;
+	}
+	.work-entry img {
+		float: right;
+		width: 4rem;
+		height: 4rem;
+		margin-left: .5rem;
+	}
+	.work-entry h3 {
+		clear: both;
+	}
+}
+
 #resume .timeline-wrap {
 	position: relative;
 	margin-top: 1.5rem;
